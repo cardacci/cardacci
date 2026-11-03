@@ -13,9 +13,9 @@
 
 ### 👋 About me
 
-Product-minded Senior Frontend Engineer with 12+ years of experience scaling products from early-stage MVPs to production-grade platforms, including a fintech I joined as a founding engineer that grew to 50,000+ users and 20M+ financial transactions. Currently building a React Native fintech platform serving 10M+ users across Latin America.
+Product-minded Senior Frontend Engineer with 12+ years of experience scaling products from early-stage MVPs to production-grade platforms, including a fintech I joined as a founding engineer that grew to 50,000+ users and 20M+ financial transactions. More recently, I built a React Native crypto fintech app for currency exchange, investments, and international money transfers, serving 10M+ users across Latin America.
 
-I combine hands-on React/TypeScript expertise with strong ownership in architecture, system design, and delivery: shipping native iOS/Android apps with Capacitor, building white-label platforms, introducing E2E testing with Playwright, and mentoring engineers to senior level. I work closely with product and backend teams, contribute to hiring, and establish standards that help teams ship with confidence.
+I combine hands-on React/TypeScript expertise with strong ownership in architecture, system design, and delivery: shipping native iOS/Android apps with Capacitor, building white-label platforms with custom Node.js build tooling, introducing E2E testing with Playwright, and mentoring engineers to senior level. I work closely with product and backend teams, contribute to hiring, and establish standards that help teams ship with confidence.
 
 Dual citizenship: Argentina 🇦🇷 & Lithuania 🇱🇹 (EU citizen), open to international and remote roles.
 
@@ -67,9 +67,10 @@ Always open to connecting, feel free to reach out.
 ### 💡 What I do
 
 - Design and own frontend architectures, from MVPs to platforms at scale
-- Ship web products to iOS and Android with Capacitor, including native API integrations
+- Ship mobile apps with React Native and Capacitor, including native API integrations
 - Build white-label platforms and shared component libraries used across teams
 - Improve performance where users feel it: bundle size, load times, offline-first caching
+- Introduce testing practices that teams actually keep: unit tests with Jest, E2E with Playwright
 - Mentor engineers, contribute to hiring, and define standards for developers and AI agents
 
 <div align="center">
